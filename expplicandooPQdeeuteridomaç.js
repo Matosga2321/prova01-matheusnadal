@@ -1,1 +1,0 @@
-//estou em semna de prova na minha escola tbm faltou deidcação ao estudo por parte minha 

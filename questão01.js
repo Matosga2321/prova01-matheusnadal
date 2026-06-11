@@ -4,7 +4,7 @@ function calcularMedia(a, b, c, d, e) {
 }
 console.log("Digite as três notas para calcular a média:");
 let nota1 = parseFloat(prompt("Digite a primeira nota:"));
-let nota2 =parseFloat(prompt("Digite a segunda nota:"));
+let nota2 = parseFloat(prompt("Digite a segunda nota:"));
 let nota3 = parseFloat(prompt("Digite a terceira nota:"));
 let nota4 = parseFloat(prompt("digite a quarta nota:"))
 let nota5 = parseFloat(prompt("digite a quinta nota:"))
